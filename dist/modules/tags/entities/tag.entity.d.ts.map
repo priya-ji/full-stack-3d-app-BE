@@ -1,0 +1,1 @@
+{"version":3,"file":"tag.entity.d.ts","sourceRoot":"","sources":["../../../../src/modules/tags/entities/tag.entity.ts"],"names":[],"mappings":"AASA,OAAO,EAAE,KAAK,EAAE,MAAM,oCAAoC,CAAC;AAE3D,qBAEa,GAAG;IAEd,EAAE,EAAE,MAAM,CAAC;IAGX,IAAI,EAAE,MAAM,CAAC;IAGb,KAAK,EAAE,MAAM,CAAC;IAGd,MAAM,EAAE,KAAK,EAAE,CAAC;IAGhB,SAAS,EAAE,IAAI,CAAC;IAGhB,SAAS,EAAE,IAAI,CAAC;CACjB"}

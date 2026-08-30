@@ -1,0 +1,1 @@
+{"version":3,"file":"create-asset.dto.d.ts","sourceRoot":"","sources":["../../../../src/modules/assets/dto/create-asset.dto.ts"],"names":[],"mappings":"AASA,qBAAa,cAAc;IAIzB,IAAI,EAAE,MAAM,CAAC;IAIb,WAAW,CAAC,EAAE,MAAM,CAAC;IAGrB,UAAU,EAAE,MAAM,CAAC;IAKnB,MAAM,CAAC,EAAE,MAAM,EAAE,CAAC;IAIlB,QAAQ,CAAC,EAAE,MAAM,CAAC;IAIlB,UAAU,CAAC,EAAE,MAAM,CAAC;CACrB"}

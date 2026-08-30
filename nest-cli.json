@@ -1,0 +1,12 @@
+{
+  "nest": [
+    {
+      "name": "default",
+      "entryFile": "main",
+      "sourceRoot": "src",
+      "compilerOptions": {
+        "deleteOutDir": true
+      }
+    }
+  ]
+}

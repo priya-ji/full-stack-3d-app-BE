@@ -1,0 +1,1 @@
+{"version":3,"file":"asset-tag.entity.d.ts","sourceRoot":"","sources":["../../../../src/modules/assets/entities/asset-tag.entity.ts"],"names":[],"mappings":"AAMA,OAAO,EAAE,KAAK,EAAE,MAAM,gBAAgB,CAAC;AACvC,OAAO,EAAE,GAAG,EAAE,MAAM,gCAAgC,CAAC;AAErD,qBACa,QAAQ;IAEnB,OAAO,EAAE,MAAM,CAAC;IAGhB,KAAK,EAAE,MAAM,CAAC;IAId,KAAK,EAAE,KAAK,CAAC;IAIb,GAAG,EAAE,GAAG,CAAC;CACV"}

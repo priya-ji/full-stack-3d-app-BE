@@ -1,0 +1,8 @@
+{"level":"info","message":"Server is running on http://localhost:3002","service":"Bootstrap","timestamp":"2026-08-30T16:15:31.555Z"}
+{"level":"info","message":"Environment: development","service":"Bootstrap","timestamp":"2026-08-30T16:15:31.556Z"}
+{"level":"info","message":"Server is running on http://localhost:3000","service":"Bootstrap","timestamp":"2026-08-30T16:17:45.643Z"}
+{"level":"info","message":"Environment: development","service":"Bootstrap","timestamp":"2026-08-30T16:17:45.644Z"}
+{"level":"info","message":"Server is running on http://localhost:3000","service":"Bootstrap","timestamp":"2026-08-30T16:18:33.747Z"}
+{"level":"info","message":"Environment: development","service":"Bootstrap","timestamp":"2026-08-30T16:18:33.748Z"}
+{"level":"info","message":"Server is running on http://localhost:3000","service":"Bootstrap","timestamp":"2026-08-30T16:19:49.571Z"}
+{"level":"info","message":"Environment: development","service":"Bootstrap","timestamp":"2026-08-30T16:19:49.572Z"}
