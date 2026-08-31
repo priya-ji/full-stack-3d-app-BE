@@ -6,3 +6,5 @@
 {"level":"info","message":"Environment: development","service":"Bootstrap","timestamp":"2026-08-30T16:18:33.748Z"}
 {"level":"info","message":"Server is running on http://localhost:3000","service":"Bootstrap","timestamp":"2026-08-30T16:19:49.571Z"}
 {"level":"info","message":"Environment: development","service":"Bootstrap","timestamp":"2026-08-30T16:19:49.572Z"}
+{"level":"info","message":"Server is running on http://localhost:3003","service":"Bootstrap","timestamp":"2026-08-31T06:52:00.405Z"}
+{"level":"info","message":"Environment: production","service":"Bootstrap","timestamp":"2026-08-31T06:52:00.406Z"}

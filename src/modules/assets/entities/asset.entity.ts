@@ -40,8 +40,8 @@ export class Asset {
   @Column({ type: 'bigint', default: 0 })
   fileSize: number; // in bytes
 
-  @Column({ type: 'uuid' })
-  categoryId: string;
+  @Column({ type: 'uuid', nullable: true })
+  categoryId: string | null;
 
   @ManyToOne(() => Category, (category) => category.assets, {
     onDelete: 'SET NULL',
@@ -58,8 +58,8 @@ export class Asset {
   })
   tags: Tag[];
 
-  @Column({ type: 'uuid' })
-  createdBy: string;
+  @Column({ type: 'uuid', nullable: true })
+  createdBy: string | null;
 
   @ManyToOne(() => User, { onDelete: 'CASCADE', nullable: true })
   @JoinColumn({ name: 'createdBy' })

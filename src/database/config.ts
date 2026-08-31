@@ -1,4 +1,5 @@
 import { TypeOrmModuleOptions } from '@nestjs/typeorm';
+import { join } from 'path';
 import { User } from '../modules/auth/entities/user.entity';
 import { Asset } from '../modules/assets/entities/asset.entity';
 import { Category } from '../modules/categories/entities/category.entity';
@@ -15,5 +16,5 @@ export const databaseConfig: TypeOrmModuleOptions = {
   synchronize: process.env.NODE_ENV === 'development',
   logging: process.env.DB_LOGGING === 'true',
   migrationsRun: true,
-  migrations: ['src/database/migrations/*.ts'],
+  migrations: [join(__dirname, 'migrations/*{.js,.ts}')],
 };

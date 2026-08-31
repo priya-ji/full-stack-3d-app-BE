@@ -3,6 +3,7 @@ import { ConfigModule, ConfigService } from '@nestjs/config';
 import { TypeOrmModule } from '@nestjs/typeorm';
 import { JwtModule } from '@nestjs/jwt';
 import { PassportModule } from '@nestjs/passport';
+import { join } from 'path';
 
 // Modules
 import { AssetsModule } from './modules/assets/assets.module';
@@ -45,6 +46,8 @@ import { Tag } from './modules/tags/entities/tag.entity';
         entities: [User, Asset, Category, Tag],
         synchronize: configService.get('NODE_ENV') === 'development',
         logging: configService.get('DB_LOGGING', false),
+        migrations: [join(__dirname, 'database/migrations/*{.js,.ts}')],
+        migrationsRun: true,
       }),
     }),
 

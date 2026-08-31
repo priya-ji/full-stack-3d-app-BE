@@ -12,6 +12,7 @@ const config_1 = require("@nestjs/config");
 const typeorm_1 = require("@nestjs/typeorm");
 const jwt_1 = require("@nestjs/jwt");
 const passport_1 = require("@nestjs/passport");
+const path_1 = require("path");
 // Modules
 const assets_module_1 = require("./modules/assets/assets.module");
 const categories_module_1 = require("./modules/categories/categories.module");
@@ -50,6 +51,8 @@ exports.AppModule = AppModule = __decorate([
                     entities: [user_entity_1.User, asset_entity_1.Asset, category_entity_1.Category, tag_entity_1.Tag],
                     synchronize: configService.get('NODE_ENV') === 'development',
                     logging: configService.get('DB_LOGGING', false),
+                    migrations: [(0, path_1.join)(__dirname, 'database/migrations/*{.js,.ts}')],
+                    migrationsRun: true,
                 }),
             }),
             // Authentication

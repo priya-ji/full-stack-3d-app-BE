@@ -9,10 +9,10 @@ export declare class Asset {
     thumbnailUrl: string;
     fileFormat: string;
     fileSize: number;
-    categoryId: string;
+    categoryId: string | null;
     category: Category;
     tags: Tag[];
-    createdBy: string;
+    createdBy: string | null;
     creator: User;
     metadata: {
         width?: number;
